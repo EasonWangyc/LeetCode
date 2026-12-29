@@ -14,7 +14,7 @@ int maxProfit(vector<int>& prices) {
     const int k = 2;
     // f[j][0]：第j轮不持股的最大利润
     // f[j][1]：第j轮持股的最大利润
-    // j：0~k+1，0代表初始买入前的状态，
+    // j：0~k+1，0代表初始买入前的状态
     vector<array<int, 2>> f(k + 2, {INT_MIN / 2, INT_MIN / 2});
     // 没有任何买卖动作，利润为0
     for(int j = 1; j <= k + 1; j++) f[j][0] = 0;
